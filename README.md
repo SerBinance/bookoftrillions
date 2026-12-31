@@ -62,3 +62,5 @@ More of his work: sites.google.com/view/serb-research/work
 
 A quick note
 Book of Trillions is for education. It explains how stablecoins work so you can ask better questions and check the data yourself. It is not financial advice, and nothing here is a recommendation to buy, sell, or hold any asset.
+
+All the learning pages live in the HTML files folder. Open them in a browser, no setup needed.
